@@ -61,8 +61,3 @@ The generated build can be deployed to a platform such as GitHub Pages, Vercel, 
 **Shalom**
 
 GitHub: @Shalom2004-maker
-
-## **License**
-Add an appropriate license for the project.
-
-Next: **Shalom2004-maker/NexGen-Solution**
