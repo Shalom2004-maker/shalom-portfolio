@@ -44,8 +44,11 @@ http://localhost:3000
 ## **Project Structure**
 .
 ├── public/       # Static assets
+
 ├── src/          # Application source code
+
 ├── package.json
+
 └── README.md
 
 ## **Deployment**
