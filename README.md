@@ -1,36 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Shalom Portfolio
+
+A modern personal portfolio for presenting projects, experience, skills, and professional achievements.
+
+## Overview
+
+This portfolio provides a clean and responsive way to introduce who I am and showcase the software projects I have built. It is designed with a focus on visual clarity, accessibility, and a smooth browsing experience across devices.
+
+## Features
+
+- Responsive portfolio design
+- About and professional introduction section
+- Project showcase
+- Technical skills presentation
+- Contact section
+- Smooth navigation and reusable UI components
+- Optimized layout for mobile and desktop devices
+
+## Tech Stack
+
+- TypeScript
+- CSS
+- JavaScript
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js
+- npm or Yarn
+
+### Installation
 
 ```bash
+git clone https://github.com/Shalom2004-maker/shalom-portfolio.git
+cd shalom-portfolio
+npm install
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
+Open the local development address displayed by your terminal, typically:
+http://localhost:3000
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+##**Project Structure**
+.
+├── public/       # Static assets
+├── src/          # Application source code
+├── package.json
+└── README.md
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+##**Deployment**
+Build the application for production:
+npm run build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The generated build can be deployed to a platform such as GitHub Pages, Vercel, or Netlify.
 
-## Learn More
+##**Author**
+**Shalom**
 
-To learn more about Next.js, take a look at the following resources:
+GitHub: @Shalom2004-maker
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+##**License**
+Add an appropriate license for the project.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Next: **Shalom2004-maker/NexGen-Solution**
