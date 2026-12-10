@@ -41,25 +41,25 @@ npm run dev
 Open the local development address displayed by your terminal, typically:
 http://localhost:3000
 
-##**Project Structure**
+## **Project Structure**
 .
 ├── public/       # Static assets
 ├── src/          # Application source code
 ├── package.json
 └── README.md
 
-##**Deployment**
+## **Deployment**
 Build the application for production:
 npm run build
 
 The generated build can be deployed to a platform such as GitHub Pages, Vercel, or Netlify.
 
-##**Author**
+## **Author**
 **Shalom**
 
 GitHub: @Shalom2004-maker
 
-##**License**
+## **License**
 Add an appropriate license for the project.
 
 Next: **Shalom2004-maker/NexGen-Solution**
